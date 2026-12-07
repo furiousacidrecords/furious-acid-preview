@@ -1,2 +1,4 @@
 User-agent: *
-Disallow: /furious-acid-preview/
+Allow: /
+
+Sitemap: https://furiousacid.com/sitemap.xml
